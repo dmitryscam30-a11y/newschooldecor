@@ -1,0 +1,9 @@
+{
+  "parent": "bmsd:custom/lampapotolokon",
+  "textures": {
+    "all": "bmsd:block/nofon",
+    "particle": "bmsd:block/potolochayalampaon",
+    "1": "bmsd:block/potolochayalampaon"
+  },
+  "render_type": "solid"
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "bmsd:custom/stulchik",
+  "textures": {
+    "all": "bmsd:block/nofon",
+    "particle": "bmsd:block/stenka",
+    "0": "bmsd:block/nojki",
+    "1": "bmsd:block/osnovanie",
+    "2": "bmsd:block/stenka",
+    "3": "bmsd:block/spinka"
+  },
+  "render_type": "solid"
+}

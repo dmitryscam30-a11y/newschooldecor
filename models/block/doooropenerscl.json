@@ -1,0 +1,18 @@
+{
+  "parent": "bmsd:custom/doorglassopened",
+  "textures": {
+    "all": "bmsd:block/nofon",
+    "particle": "bmsd:block/nojki",
+    "0": "bmsd:block/ramka",
+    "1": "bmsd:block/ramka2",
+    "2": "bmsd:block/ramka3",
+    "3": "bmsd:block/ramka4",
+    "4": "bmsd:block/nnnophon",
+    "5": "bmsd:block/doorram1op",
+    "6": "bmsd:block/doorrampop2",
+    "7": "bmsd:block/doorrampop3",
+    "8": "bmsd:block/rutchaopen1",
+    "9": "bmsd:block/rutckaopen"
+  },
+  "render_type": "solid"
+}

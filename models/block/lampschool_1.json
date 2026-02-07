@@ -1,0 +1,12 @@
+{
+  "parent": "bmsd:custom/lampotcka",
+  "textures": {
+    "all": "bmsd:block/nofon",
+    "particle": "bmsd:block/osnovaniee",
+    "0": "bmsd:block/lampotcha",
+    "1": "bmsd:block/kreplenie",
+    "2": "bmsd:block/osnonag",
+    "3": "bmsd:block/osnovaniee"
+  },
+  "render_type": "solid"
+}

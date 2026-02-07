@@ -1,0 +1,13 @@
+{
+  "parent": "bmsd:custom/dddddopened",
+  "textures": {
+    "all": "bmsd:block/nnnophon",
+    "particle": "bmsd:block/doorram1ooop",
+    "3": "bmsd:block/doorram1ooop",
+    "4": "bmsd:block/glassmitoo",
+    "5": "bmsd:block/rutckaoo1",
+    "6": "bmsd:block/rutckaoo2",
+    "7": "bmsd:block/doorram1ooop"
+  },
+  "render_type": "solid"
+}

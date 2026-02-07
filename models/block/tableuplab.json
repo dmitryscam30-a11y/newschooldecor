@@ -1,0 +1,10 @@
+{
+  "parent": "bmsd:custom/tableupl",
+  "textures": {
+    "all": "bmsd:block/nnnophon",
+    "particle": "bmsd:block/glassmitoo",
+    "0": "bmsd:block/glassmitoo",
+    "1": "bmsd:block/leaberup"
+  },
+  "render_type": "solid"
+}
